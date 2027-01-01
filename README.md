@@ -4,6 +4,16 @@ Filza 5.0.1 activation bypass for iOS 27 on roothide and iDroid, packaged as a r
 
 Tested on iDroid iOS 27.2.0 with Filza 5.0.1-8.
 
+## Install from the Irisin source
+
+Add this source in Irisin (**Repositories → Add Repository**):
+
+```
+https://h1ddenadm1n.github.io/Irisin/
+```
+
+The source carries the matching upstream Filza 5.0.1-8 package (`com.tigisoftware.filza64bit`, `iphoneos-arm64e`, unmodified from TIGI Software's repo) next to Filza-Crack, so Filza and Filza-Crack can both be installed and updated from Irisin. Filza-Crack depends on `com.tigisoftware.filza64bit`, so installing it pulls Filza in when it is missing. Landing page: <https://h1ddenadm1n.github.io/Irisin/>.
+
 ## How Filza handles activation
 
 Filza checks its license inside its own binary. Every `TweakInject/*.plist` on the test devices was scanned and none filtered `com.tigisoftware.Filza`; the SpringBoard cracking packages cover other apps. Filza reads `SerialNumber` and `SerialNumber-Sig` from its own preferences domain (`com.tigisoftware.Filza`). The signature is a base64 RSA-SHA1 value over `Fz-<device-serial>`.
