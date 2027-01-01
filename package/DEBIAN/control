@@ -1,0 +1,15 @@
+Package: com.filzacrack.ios27
+Name: Filza-Crack
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: H1DDENADM1N
+Author: H1DDENADM1N
+Section: Tweaks
+Depends: firmware (>= 27.0), roothide, com.tigisoftware.filza64bit
+Description: Filza 5.0.1 activation bypass for iOS 27 roothide / iDroid.
+ Filza's activation check is compiled into Filza's own binary:
+ _ZTL7624417887 validates three serial-derived values and __uxvkppt_ verifies
+ the RSA signature of SerialNumber-Sig over Fz-<device-serial>. Filza-Crack
+ patches those five functions to return valid in memory through ElleKit and
+ seeds placeholder license keys in Filza's preferences.
+Tag: purpose::extension, role::enduser

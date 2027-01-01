@@ -1,0 +1,3 @@
+#!/bin/sh
+# Filza-Crack (iOS 27 / roothide) - nothing left to clean up (prerm restored Filza).
+exit 0

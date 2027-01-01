@@ -1,0 +1,6 @@
+.build/
+dist/
+.workbuddy/
+askpass.cmd
+__pycache__/
+*.pyc

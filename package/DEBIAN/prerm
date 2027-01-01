@@ -1,0 +1,14 @@
+#!/bin/sh
+# Filza-Crack (iOS 27 / roothide) - restore the original Filza binary on removal.
+set -e
+
+CTL=""
+for p in /usr/libexec/filzacrack/filzacrackctl \
+         /private/var/containers/Bundle/Application/.jbroot-*/usr/libexec/filzacrack/filzacrackctl; do
+    if [ -x "$p" ]; then CTL="$p"; break; fi
+done
+
+if [ -n "$CTL" ]; then
+    "$CTL" restore >/dev/null 2>&1 || true
+fi
+exit 0
